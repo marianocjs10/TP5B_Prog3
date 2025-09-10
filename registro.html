@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <header></header>
+    <main>
+        <section id="registro">
+            <h2>Registro del estudiante</h2>
+            <form>
+                <fieldset>
+                    <legend>Datos del estudiante</legend>
+                    
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required><br><br>
+                
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" placeholder="Ej. correo@ejemplo.com" required><br><br>
+
+                    <label for="pass">Contraseña:</label>
+                    <input type="password" id="pass" placeholder="Mínimo 8 caracteres" minlength="8" required><br><br>
+                
+                    <label>Género:</label>
+                    <input type="radio" id="masculino" name="genero" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" id="femenino" name="genero" value="femenino">
+                    <label for="femenino">Femenino</label>
+                    <input type="radio" id="otro" name="genero" value="otro">
+                    <label for="otro">Otro</label><br><br>
+                    
+                    <label>Intereses:</label>
+                    <input type="checkbox" name="intereses" id="musica">
+                    <label for="musica">Música</label>
+                    <input type="checkbox" name="intereses" id="deporte">
+                    <label for="deporte">Deporte</label>
+                    <input type="checkbox" name="intereses" id="lectura">
+                    <label for="lectura">Lectura</label><br><br>
+
+                    <label for="comentarios">Comentarios:</label><br>
+                    <textarea name="comentarios" id="comentarios" rows="2" placeholder="Escriba un comentario..."></textarea><br><br>
+                
+                    <select name="pais" id="pais">
+                        <option disabled selected>Elija una opción</option>
+                        <option value="ar">Argentina</option>
+                        <option value="br">Brasil</option>
+                        <option value="cl">Chile</option>
+                    </select><br><br>
+
+                    <input type="button" value="Registrarme">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
